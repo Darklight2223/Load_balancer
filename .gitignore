@@ -1,0 +1,13 @@
+# Compiled executables
+*.exe
+*.obj
+*.o
+
+# Visual Studio / VS Code configuration folders
+.vscode/
+.vs/
+*.suo
+
+# Operating System generated files
+.DS_Store
+Thumbs.db
